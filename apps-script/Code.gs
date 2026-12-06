@@ -25,7 +25,8 @@ function doPost(e) {
     const shC = sheet_(CLIENTES, H_CLIENTES);
 
     // Reintentos: si el código ya está, no se duplica.
-    const codigos = shP.getRange(2, 1, Math.max(shP.getLastRow() - 1, 0), 1).getValues().flat();
+    const filas = shP.getLastRow() - 1;
+    const codigos = filas > 0 ? shP.getRange(2, 1, filas, 1).getValues().flat() : [];
     if (codigos.indexOf(d.codigo) !== -1) return out_({ ok: true, duplicado: true });
 
     const fecha = new Date(d.fecha || Date.now());
