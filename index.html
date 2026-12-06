@@ -298,7 +298,7 @@
     .view-tabs{gap:22px}
   }
 </style>
-<link rel="stylesheet" href="improvements.css?v=20261117-aromas">
+<link rel="stylesheet" href="improvements.css?v=20261206-duna">
 
 <div class="announcement" aria-label="Venta mayorista. Envíos a todo el país. Primera compra desde $180.000"><div class="announcement-track" aria-hidden="true"><div class="announcement-group"><span>VENTA MAYORISTA <span>·</span> Envíos a todo el país <span>·</span> Primera compra desde $180.000</span><span>VENTA MAYORISTA <span>·</span> Envíos a todo el país <span>·</span> Primera compra desde $180.000</span></div><div class="announcement-group"><span>VENTA MAYORISTA <span>·</span> Envíos a todo el país <span>·</span> Primera compra desde $180.000</span><span>VENTA MAYORISTA <span>·</span> Envíos a todo el país <span>·</span> Primera compra desde $180.000</span></div></div></div>
 <header class="top">
@@ -535,6 +535,8 @@ const AROMA_GUIDE = [
 ];
 
 const PRODUCTS = [
+  {"sku": "DIF-DUNA-AMBAR", "nombre": "Difusor Duna Ámbar", "linea": "difusor-hogar", "tamano": "Con recarga de 400 ml", "precio_mayorista": null, "precio_sugerido": 58000, "precio_sugerido_confirmado": true, "aromas": ["Bamboo", "Cerezo en Flor", "Cher", "Citric Bomb", "Flores Blancas", "Flor Oriental", "Gardenia", "Pepino y Melón", "Vainilla y Coco", "Santal Wood"], "nota": "Envase de vidrio. Incluye recarga de 400 ml y 5 varillas extra gruesas color crudo de 50 cm.", "imagen": "https://acdn-us.mitiendanube.com/stores/002/130/994/products/pomelli_photoshoot_image_4_5_1113-3-67a565277647ef78e717945896949127-1024-1024.webp"},
+  {"sku": "DIF-DUNA-FUME", "nombre": "Difusor Duna Fumé", "linea": "difusor-hogar", "tamano": "Con recarga de 400 ml", "precio_mayorista": null, "precio_sugerido": 58000, "precio_sugerido_confirmado": true, "aromas": ["Bamboo", "Cerezo en Flor", "Cher", "Citric Bomb", "Flores Blancas", "Flor Oriental", "Gardenia", "Pepino y Melón", "Vainilla y Coco", "Santal Wood"], "nota": "Envase de vidrio. Incluye recarga de 400 ml y 5 varillas extra gruesas color crudo de 50 cm.", "imagen": "https://acdn-us.mitiendanube.com/stores/002/130/994/products/img_7559-1aa647233f7ba852a417957871246651-1024-1024.webp"},
   {sku:"DIF-SILVER-100",nombre:"Difusor Silver",linea:"difusor-hogar",tamano:"100ml",precio_mayorista:10000,precio_sugerido:21500,precio_sugerido_confirmado:true,aromas:"todos",nota:"Envase de vidrio. Incluye 5 varillas de ratán negras.",imagen:"https://acdn-us.mitiendanube.com/stores/002/130/994/products/40f49a06-3b11-4579-984a-b01a89f8c241-6521b6dde6829d322717928819850330-1024-1024.webp"},
   {sku:"VELA-PEONIA",nombre:"Vela Peonia",linea:"velas-aromaticas",precio_mayorista:11000,precio_sugerido:20700,precio_sugerido_confirmado:true,aromas:"todos",imagen:"https://acdn-us.mitiendanube.com/stores/002/130/994/products/pomelli_photoshoot_image_9_16_0419-18-5e7eb90cfd9f7dff6617766400059925-1024-1024.webp"},
   {sku:"VELA-TENNESSEE",nombre:"Vela Tennessee",linea:"velas-aromaticas",tamano:"200ml",precio_mayorista:10000,precio_sugerido:18000,precio_sugerido_confirmado:false,aromas:"todos",nota:"Vela básica en vaso de vidrio, sin cristales. Imagen ilustrativa.",imagen:"assets/productos/vela-tennessee.png"},
@@ -553,7 +555,7 @@ const PRODUCTS = [
   {sku:"DIF-BRUMA-125",nombre:"Difusor Bruma",linea:"difusor-hogar",tamano:"125ml",precio_mayorista:9000,precio_sugerido:19600,precio_sugerido_confirmado:true,aromas:"todos",personalizable_etiqueta:true},
   {sku:"DIF-SERENE-250",nombre:"Difusor Serene",linea:"difusor-hogar",tamano:"250ml",precio_mayorista:13000,precio_sugerido:28800,precio_sugerido_confirmado:false,aromas:"todos",personalizable_etiqueta:true},
   {sku:"DIF-NORDICO-100",nombre:"Difusor Nórdico",linea:"difusor-hogar",tamano:"100cc",precio_mayorista:11500,precio_sugerido:23500,precio_sugerido_confirmado:true,aromas:"todos",personalizable_etiqueta:true},
-  {sku:"DIF-LABRADO-400",nombre:"Difusor Labrado",linea:"difusor-hogar",tamano:"400ml",precio_mayorista:32000,precio_sugerido:55200,precio_sugerido_confirmado:true,aromas:"todos",personalizable_etiqueta:true},
+  {sku:"DIF-LABRADO-400",sin_stock:true,nombre:"Difusor Labrado",linea:"difusor-hogar",tamano:"400ml",precio_mayorista:32000,precio_sugerido:55200,precio_sugerido_confirmado:true,aromas:"todos",personalizable_etiqueta:true},
   {sku:"DIF-REFILL-1000",nombre:"Refill Difusor",linea:"difusor-hogar",tamano:"1000ml",precio_mayorista:30000,precio_sugerido:61000,precio_sugerido_confirmado:true,aromas:"todos",nota:"Viene solo el bidón, sin el difusor"},
   {sku:"DIF-AUTO-30",nombre:"Difusor de Auto",linea:"difusor-auto",tamano:"30ml",precio_mayorista:4000,precio_sugerido:5800,precio_sugerido_confirmado:true,aromas:"todos"},
   {sku:"VAR-50-X5",nombre:"Varillas 50cm",linea:"accesorios",tamano:"pack x5",precio_mayorista:3500,precio_sugerido:6000,precio_sugerido_confirmado:true},
@@ -600,7 +602,7 @@ try {
   if (saved && Array.isArray(saved.cart)) state = saved;
 } catch(e) {}
 
-state.cart = state.cart.filter(l => l && PRODUCTS.some(p => p.sku === l.sku && p.precio_mayorista > 0) && Number.isInteger(l.cantidad) && l.cantidad > 0 && (l.aroma == null || AROMAS.some(a => a.nombre === l.aroma)));
+state.cart = state.cart.filter(l => l && PRODUCTS.some(p => p.sku === l.sku && !p.sin_stock && p.precio_mayorista > 0) && Number.isInteger(l.cantidad) && l.cantidad > 0 && (l.aroma == null || AROMAS.some(a => a.nombre === l.aroma)));
 if (!["primera", "reposicion"].includes(state.tipo)) state.tipo = "primera";
 let customerDraft = {};
 try {
@@ -665,6 +667,13 @@ document.getElementById("condToggle").addEventListener("click", () => {
 
 /* ---------------- product grid ---------------- */
 function productCard(p){
+  if (p.sin_stock) {
+    const card = document.createElement("div");
+    card.className = "card sold-out";
+    card.innerHTML = `<div class="ph"><img src="${img(p.sku)}" alt="${p.nombre}" loading="lazy"></div><div class="body"><h3>${p.nombre}</h3><div class="tam">${p.tamano || ""}</div><div class="price-row"><span class="price-mayor tnum">${fmt(p.precio_mayorista)}</span>${p.precio_sugerido ? `<span class="price-sug">Venta sugerida: ${fmt(p.precio_sugerido)}</span>` : ""}</div><button class="add-btn" disabled>Sin stock</button></div>`;
+    return card;
+  }
+
   if (p.precio_mayorista == null) {
     const card = document.createElement("div");
     card.className = "card";
@@ -777,7 +786,7 @@ function renderGrid(){
 
 /* ---------------- cart logic ---------------- */
 function addToCart(sku, aroma, cantidad = 1){
-  if (!PRODUCTS.some(p => p.sku === sku && p.precio_mayorista > 0)) return;
+  if (!PRODUCTS.some(p => p.sku === sku && !p.sin_stock && p.precio_mayorista > 0)) return;
   const existing = state.cart.find(l => l.sku === sku && l.aroma === aroma);
   if (existing) existing.cantidad += cantidad;
   else state.cart.push({ sku, aroma, cantidad });

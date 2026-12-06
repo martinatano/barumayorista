@@ -119,3 +119,6 @@ input.search,.product-qty,.card select.aroma-pick,.purchase-type select,.filters
 #aromasList .aroma-card p{font-size:13px;line-height:1.85}
 @media(max-width:1000px){#aromasList{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.store-nav{gap:8px;flex-wrap:wrap}#viewAromas .intro{padding:28px 20px 20px}#aromasList{padding:0 20px 36px;grid-template-columns:1fr;gap:4px}}
+
+/* Productos temporalmente agotados */
+.sold-out .add-btn:disabled { background: #ededed; color: #6b6b6b; cursor: not-allowed; border: 1px solid #dedede; box-shadow: none; }
