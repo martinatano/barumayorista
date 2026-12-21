@@ -298,7 +298,7 @@
     .view-tabs{gap:22px}
   }
 </style>
-<link rel="stylesheet" href="improvements.css?v=20261206-duna">
+<link rel="stylesheet" href="improvements.css?v=20261220-aromas-intensidad">
 
 <div class="announcement" aria-label="Venta mayorista. Envíos a todo el país. Primera compra desde $180.000"><div class="announcement-track" aria-hidden="true"><div class="announcement-group"><span>VENTA MAYORISTA <span>·</span> Envíos a todo el país <span>·</span> Primera compra desde $180.000</span><span>VENTA MAYORISTA <span>·</span> Envíos a todo el país <span>·</span> Primera compra desde $180.000</span></div><div class="announcement-group"><span>VENTA MAYORISTA <span>·</span> Envíos a todo el país <span>·</span> Primera compra desde $180.000</span><span>VENTA MAYORISTA <span>·</span> Envíos a todo el país <span>·</span> Primera compra desde $180.000</span></div></div></div>
 <header class="top">
@@ -418,125 +418,172 @@ const AROMAS = [
   {
     "nombre": "Gardenia",
     "perfil": "Floral · Frutal",
-    "descripcion": "Salida fresca con manzana y muguet. Corazón de gardenia, jazmín y tuberosa. Fondo de almizcle suave y envolvente."
+    "descripcion": "Salida fresca con manzana y muguet. Corazón de gardenia, jazmín y tuberosa. Fondo de almizcle suave y envolvente.",
+    "intensidad": "Delicada"
   },
   {
     "nombre": "Flor Oriental",
     "perfil": "Oriental · Dulce · Floral",
-    "descripcion": "Notas frutales de pera y manzana. Corazón de jazmín, azahar e iris. Fondo de vainilla, tonka, praliné y pachulí."
+    "descripcion": "Notas frutales de pera y manzana. Corazón de jazmín, azahar e iris. Fondo de vainilla, tonka, praliné y pachulí.",
+    "intensidad": "Alta"
   },
   {
     "nombre": "Cerezo en Flor",
     "perfil": "Frutal · Floral · Dulce",
-    "descripcion": "Salida vibrante con manzana, fresa y durazno. Bouquet de rosa, jazmín e iris. Fondo cálido de almizcle, vainilla y maderas."
+    "descripcion": "Salida vibrante con manzana, fresa y durazno. Bouquet de rosa, jazmín e iris. Fondo cálido de almizcle, vainilla y maderas.",
+    "intensidad": "Media"
   },
   {
     "nombre": "Cher",
     "perfil": "Cítrico · Floral · Fresco",
-    "descripcion": "Salida cítrica con bergamota, mandarina y neroli. Corazón de jazmín e iris. Fondo cálido de almizcle y maderas."
+    "descripcion": "Salida cítrica con bergamota, mandarina y neroli. Corazón de jazmín e iris. Fondo cálido de almizcle y maderas.",
+    "intensidad": "Delicada"
   },
   {
     "nombre": "Flores Blancas",
     "perfil": "Floral · Cítrico",
-    "descripcion": "Apertura aldehídica y cítrica de naranja. Corazón de muguet, jazmín y gardenia. Fondo almizclado suave y duradero."
+    "descripcion": "Apertura aldehídica y cítrica de naranja. Corazón de muguet, jazmín y gardenia. Fondo almizclado suave y duradero.",
+    "intensidad": "Delicada"
   },
   {
     "nombre": "Manzana y Canela",
     "perfil": "Especiado · Frutal · Dulce",
-    "descripcion": "Frescura de manzana y naranja con un toque de canela y flores suaves. Base dulce de vainilla y ámbar que perdura."
+    "descripcion": "Frescura de manzana y naranja con un toque de canela y flores suaves. Base dulce de vainilla y ámbar que perdura.",
+    "intensidad": "Alta"
   },
   {
     "nombre": "Pepino y Melón",
     "perfil": "Fresco · Frutal",
-    "descripcion": "Combinación fresca de pepino y melón. Corazón de florales suaves y acordes acuáticos. Fondo de almizcle, ámbar y maderas."
+    "descripcion": "Combinación fresca de pepino y melón. Corazón de florales suaves y acordes acuáticos. Fondo de almizcle, ámbar y maderas.",
+    "intensidad": "Media"
   },
   {
     "nombre": "Bamboo",
     "perfil": "Floral · Fresco · Frutal",
-    "descripcion": "Salida floral y acuosa de muguet y melón verde. Corazón de peonía, jazmín, jacinto y muguet. Fondo cálido de sándalo y almizcle."
+    "descripcion": "Salida floral y acuosa de muguet y melón verde. Corazón de peonía, jazmín, jacinto y muguet. Fondo cálido de sándalo y almizcle.",
+    "intensidad": "Delicada"
   },
   {
     "nombre": "Vainilla y Coco",
     "perfil": "Dulce · Floral · Oriental",
-    "descripcion": "Apertura cremosa y exótica de vainilla y coco. Corazón dulce floral de flores delicadas. Fondo envolvente de vainilla, dulce de leche, ámbar y almizcles."
+    "descripcion": "Apertura cremosa y exótica de vainilla y coco. Corazón dulce floral de flores delicadas. Fondo envolvente de vainilla, dulce de leche, ámbar y almizcles.",
+    "intensidad": "Alta"
   },
   {
     "nombre": "Citric Bomb",
     "perfil": "Cítrico · Frutal · Floral · Fresco",
-    "descripcion": "Explosión cítrica de pitanga, bergamota, pomelo, lima, naranja y limón. Corazón floral y frutal de jazmín, durazno y cassis. Fondo sensual de sándalo y almizcle."
+    "descripcion": "Explosión cítrica de pitanga, bergamota, pomelo, lima, naranja y limón. Corazón floral y frutal de jazmín, durazno y cassis. Fondo sensual de sándalo y almizcle.",
+    "intensidad": "Alta"
   },
   {
     "nombre": "Santal Wood",
     "perfil": "Amaderado · Fresco · Especiado",
-    "descripcion": "Salida fresca y especiada de bergamota, eucalipto, cardamomo y comino. Corazón resinoso de olíbano y bálsamo de gurjum. Fondo cálido de sándalo cremoso, cedro, almizcle, ámbar y vainilla."
+    "descripcion": "Salida fresca y especiada de bergamota, eucalipto, cardamomo y comino. Corazón resinoso de olíbano y bálsamo de gurjum. Fondo cálido de sándalo cremoso, cedro, almizcle, ámbar y vainilla.",
+    "intensidad": "Media"
+  },
+  {
+    "nombre": "ONE",
+    "perfil": "Fresco · Cítrico · Floral",
+    "descripcion": "Inspirado en CK One de Calvin Klein. Salida fresca de bergamota y té verde. Corazón de muguet, gardenia e iris, con cardamomo y toques verdes y frutales. Fondo cálido de sándalo, cedro y ámbar.",
+    "intensidad": "Media"
+  },
+  {
+    "nombre": "Hibiscus",
+    "perfil": "Frutal · Dulce · Floral",
+    "descripcion": "Salida tropical de coco, frutilla, frambuesa, durazno, ananá y mango. Corazón de jazmín y lirio con toques cítricos. Fondo cálido y envolvente de vainilla y sándalo.",
+    "intensidad": "Alta"
   }
 ];
 const AROMA_GUIDE = [
   {
     "nombre": "Gardenia",
     "perfil": "Floral · Frutal",
-    "descripcion": "Salida fresca con manzana y muguet. Corazón de gardenia, jazmín y tuberosa. Fondo de almizcle suave y envolvente."
+    "descripcion": "Salida fresca con manzana y muguet. Corazón de gardenia, jazmín y tuberosa. Fondo de almizcle suave y envolvente.",
+    "intensidad": "Delicada"
   },
   {
     "nombre": "Flor Oriental",
     "perfil": "Oriental · Dulce · Floral",
-    "descripcion": "Notas frutales de pera y manzana. Corazón de jazmín, azahar e iris. Fondo de vainilla, tonka, praliné y pachulí."
+    "descripcion": "Notas frutales de pera y manzana. Corazón de jazmín, azahar e iris. Fondo de vainilla, tonka, praliné y pachulí.",
+    "intensidad": "Alta"
   },
   {
     "nombre": "Cerezo en Flor",
     "perfil": "Frutal · Floral · Dulce",
-    "descripcion": "Salida vibrante con manzana, fresa y durazno. Bouquet de rosa, jazmín e iris. Fondo cálido de almizcle, vainilla y maderas."
+    "descripcion": "Salida vibrante con manzana, fresa y durazno. Bouquet de rosa, jazmín e iris. Fondo cálido de almizcle, vainilla y maderas.",
+    "intensidad": "Media"
   },
   {
     "nombre": "Madreselva",
     "perfil": "Fresco · Floral",
-    "descripcion": "Apertura fresca con notas acuáticas, coco y durazno. Corazón de flores blancas y rosas. Fondo de almizcle y clavo."
+    "descripcion": "Apertura fresca con notas acuáticas, coco y durazno. Corazón de flores blancas y rosas. Fondo de almizcle y clavo.",
+    "intensidad": "Media"
   },
   {
     "nombre": "Cher",
     "perfil": "Cítrico · Floral · Fresco",
-    "descripcion": "Salida cítrica con bergamota, mandarina y neroli. Corazón de jazmín e iris. Fondo cálido de almizcle y maderas."
+    "descripcion": "Salida cítrica con bergamota, mandarina y neroli. Corazón de jazmín e iris. Fondo cálido de almizcle y maderas.",
+    "intensidad": "Delicada"
   },
   {
     "nombre": "Flores Blancas",
     "perfil": "Floral · Cítrico",
-    "descripcion": "Apertura aldehídica y cítrica de naranja. Corazón de muguet, jazmín y gardenia. Fondo almizclado suave y duradero."
+    "descripcion": "Apertura aldehídica y cítrica de naranja. Corazón de muguet, jazmín y gardenia. Fondo almizclado suave y duradero.",
+    "intensidad": "Delicada"
   },
   {
     "nombre": "Manzana y Canela",
     "perfil": "Especiado · Frutal · Dulce",
-    "descripcion": "Frescura de manzana y naranja con un toque de canela y flores suaves. Base dulce de vainilla y ámbar que perdura."
+    "descripcion": "Frescura de manzana y naranja con un toque de canela y flores suaves. Base dulce de vainilla y ámbar que perdura.",
+    "intensidad": "Alta"
   },
   {
     "nombre": "Pepino y Melón",
     "perfil": "Fresco · Frutal",
-    "descripcion": "Combinación fresca de pepino y melón. Corazón de florales suaves y acordes acuáticos. Fondo de almizcle, ámbar y maderas."
+    "descripcion": "Combinación fresca de pepino y melón. Corazón de florales suaves y acordes acuáticos. Fondo de almizcle, ámbar y maderas.",
+    "intensidad": "Media"
   },
   {
     "nombre": "Bamboo",
     "perfil": "Floral · Fresco · Frutal",
-    "descripcion": "Salida floral y acuosa de muguet y melón verde. Corazón de peonía, jazmín, jacinto y muguet. Fondo cálido de sándalo y almizcle."
+    "descripcion": "Salida floral y acuosa de muguet y melón verde. Corazón de peonía, jazmín, jacinto y muguet. Fondo cálido de sándalo y almizcle.",
+    "intensidad": "Delicada"
   },
   {
     "nombre": "Vainilla y Coco",
     "perfil": "Dulce · Floral · Oriental",
-    "descripcion": "Apertura cremosa y exótica de vainilla y coco. Corazón dulce floral de flores delicadas. Fondo envolvente de vainilla, dulce de leche, ámbar y almizcles."
+    "descripcion": "Apertura cremosa y exótica de vainilla y coco. Corazón dulce floral de flores delicadas. Fondo envolvente de vainilla, dulce de leche, ámbar y almizcles.",
+    "intensidad": "Alta"
   },
   {
     "nombre": "Citric Bomb",
     "perfil": "Cítrico · Frutal · Floral · Fresco",
-    "descripcion": "Explosión cítrica de pitanga, bergamota, pomelo, lima, naranja y limón. Corazón floral y frutal de jazmín, durazno y cassis. Fondo sensual de sándalo y almizcle."
+    "descripcion": "Explosión cítrica de pitanga, bergamota, pomelo, lima, naranja y limón. Corazón floral y frutal de jazmín, durazno y cassis. Fondo sensual de sándalo y almizcle.",
+    "intensidad": "Alta"
   },
   {
     "nombre": "Santal Wood",
     "perfil": "Amaderado · Fresco · Especiado",
-    "descripcion": "Salida fresca y especiada de bergamota, eucalipto, cardamomo y comino. Corazón resinoso de olíbano y bálsamo de gurjum. Fondo cálido de sándalo cremoso, cedro, almizcle, ámbar y vainilla."
+    "descripcion": "Salida fresca y especiada de bergamota, eucalipto, cardamomo y comino. Corazón resinoso de olíbano y bálsamo de gurjum. Fondo cálido de sándalo cremoso, cedro, almizcle, ámbar y vainilla.",
+    "intensidad": "Media"
+  },
+  {
+    "nombre": "ONE",
+    "perfil": "Fresco · Cítrico · Floral",
+    "descripcion": "Inspirado en CK One de Calvin Klein. Salida fresca de bergamota y té verde. Corazón de muguet, gardenia e iris, con cardamomo y toques verdes y frutales. Fondo cálido de sándalo, cedro y ámbar.",
+    "intensidad": "Media"
+  },
+  {
+    "nombre": "Hibiscus",
+    "perfil": "Frutal · Dulce · Floral",
+    "descripcion": "Salida tropical de coco, frutilla, frambuesa, durazno, ananá y mango. Corazón de jazmín y lirio con toques cítricos. Fondo cálido y envolvente de vainilla y sándalo.",
+    "intensidad": "Alta"
   }
 ];
 
 const PRODUCTS = [
-  {"sku": "DIF-DUNA-AMBAR", "nombre": "Difusor Duna Ámbar", "linea": "difusor-hogar", "tamano": "Con recarga de 400 ml", "precio_mayorista": 33000, "precio_sugerido": 58000, "precio_sugerido_confirmado": true, "aromas": ["Bamboo", "Cerezo en Flor", "Cher", "Citric Bomb", "Flores Blancas", "Flor Oriental", "Gardenia", "Pepino y Melón", "Vainilla y Coco", "Santal Wood"], "nota": "Envase de vidrio. Incluye recarga de 400 ml y 5 varillas extra gruesas color crudo de 50 cm.", "imagen": "https://acdn-us.mitiendanube.com/stores/002/130/994/products/pomelli_photoshoot_image_4_5_1113-3-67a565277647ef78e717945896949127-1024-1024.webp"},
-  {"sku": "DIF-DUNA-FUME", "nombre": "Difusor Duna Fumé", "linea": "difusor-hogar", "tamano": "Con recarga de 400 ml", "precio_mayorista": 33000, "precio_sugerido": 58000, "precio_sugerido_confirmado": true, "aromas": ["Bamboo", "Cerezo en Flor", "Cher", "Citric Bomb", "Flores Blancas", "Flor Oriental", "Gardenia", "Pepino y Melón", "Vainilla y Coco", "Santal Wood"], "nota": "Envase de vidrio. Incluye recarga de 400 ml y 5 varillas extra gruesas color crudo de 50 cm.", "imagen": "https://acdn-us.mitiendanube.com/stores/002/130/994/products/img_7559-1aa647233f7ba852a417957871246651-1024-1024.webp"},
+  {"sku": "DIF-DUNA-AMBAR", "nombre": "Difusor Duna Ámbar", "linea": "difusor-hogar", "tamano": "Con recarga de 400 ml", "precio_mayorista": 33000, "precio_sugerido": 58000, "precio_sugerido_confirmado": true, "aromas": ["Bamboo", "Cerezo en Flor", "Cher", "Citric Bomb", "Flores Blancas", "Flor Oriental", "Gardenia", "Pepino y Melón", "Vainilla y Coco", "Santal Wood", "ONE", "Hibiscus"], "nota": "Envase de vidrio. Incluye recarga de 400 ml y 5 varillas extra gruesas color crudo de 50 cm.", "imagen": "https://acdn-us.mitiendanube.com/stores/002/130/994/products/pomelli_photoshoot_image_4_5_1113-3-67a565277647ef78e717945896949127-1024-1024.webp"},
+  {"sku": "DIF-DUNA-FUME", "nombre": "Difusor Duna Fumé", "linea": "difusor-hogar", "tamano": "Con recarga de 400 ml", "precio_mayorista": 33000, "precio_sugerido": 58000, "precio_sugerido_confirmado": true, "aromas": ["Bamboo", "Cerezo en Flor", "Cher", "Citric Bomb", "Flores Blancas", "Flor Oriental", "Gardenia", "Pepino y Melón", "Vainilla y Coco", "Santal Wood", "ONE", "Hibiscus"], "nota": "Envase de vidrio. Incluye recarga de 400 ml y 5 varillas extra gruesas color crudo de 50 cm.", "imagen": "https://acdn-us.mitiendanube.com/stores/002/130/994/products/img_7559-1aa647233f7ba852a417957871246651-1024-1024.webp"},
   {sku:"DIF-SILVER-100",nombre:"Difusor Silver",linea:"difusor-hogar",tamano:"100ml",precio_mayorista:10000,precio_sugerido:21500,precio_sugerido_confirmado:true,aromas:"todos",nota:"Envase de vidrio. Incluye 5 varillas de ratán negras.",imagen:"https://acdn-us.mitiendanube.com/stores/002/130/994/products/40f49a06-3b11-4579-984a-b01a89f8c241-6521b6dde6829d322717928819850330-1024-1024.webp"},
   {sku:"VELA-PEONIA",nombre:"Vela Peonia",linea:"velas-aromaticas",precio_mayorista:11000,precio_sugerido:20700,precio_sugerido_confirmado:true,aromas:"todos",imagen:"https://acdn-us.mitiendanube.com/stores/002/130/994/products/pomelli_photoshoot_image_9_16_0419-18-5e7eb90cfd9f7dff6617766400059925-1024-1024.webp"},
   {sku:"VELA-TENNESSEE",nombre:"Vela Tennessee",linea:"velas-aromaticas",tamano:"200ml",precio_mayorista:10000,precio_sugerido:18000,precio_sugerido_confirmado:false,aromas:"todos",nota:"Vela básica en vaso de vidrio, sin cristales. Imagen ilustrativa.",imagen:"assets/productos/vela-tennessee.png"},
@@ -547,7 +594,7 @@ const PRODUCTS = [
   {"sku": "VELA-MOLDE-BOUQUET", "nombre": "Vela Bouquet", "linea": "velas-molde", "precio_mayorista": 8000, "precio_sugerido": 15000, "precio_sugerido_confirmado": true, "imagen": "https://acdn-us.mitiendanube.com/stores/002/130/994/products/pomelli_photoshoot_image_9_16_0419-28-33826391635b84cf6717766405741685-640-0.webp"},
   {"sku": "VELA-MOLDE-TEDDY", "nombre": "Vela Teddy", "linea": "velas-molde", "precio_mayorista": 9500, "precio_sugerido": 17300, "precio_sugerido_confirmado": true, "imagen": "https://acdn-us.mitiendanube.com/stores/002/130/994/products/img_2962-e104148f0716e2c18917813151902570-640-0.webp"},
 
-  {"sku": "HS-SAMPLE-5", "nombre": "Home Spray Sample", "linea": "home-spray", "tamano": "5ml", "precio_mayorista": 800, "precio_sugerido": 1200, "precio_sugerido_confirmado": true, "aromas": ["Bamboo", "Cerezo en Flor", "Cher", "Citric Bomb", "Flores Blancas", "Flor Oriental", "Gardenia", "Pepino y Melón", "Santal Wood", "Vainilla y Coco"], "nota": "Muestra de 5 ml para probar los aromas antes de elegir el formato grande. Precio por unidad.", "imagen": "https://acdn-us.mitiendanube.com/stores/002/130/994/products/img_7976-10e45958fb773c10ac17967838856403-640-0.webp"},
+  {"sku": "HS-SAMPLE-5", "nombre": "Home Spray Sample", "linea": "home-spray", "tamano": "5ml", "precio_mayorista": 800, "precio_sugerido": 1200, "precio_sugerido_confirmado": true, "aromas": ["Bamboo", "Cerezo en Flor", "Cher", "Citric Bomb", "Flores Blancas", "Flor Oriental", "Gardenia", "Pepino y Melón", "Santal Wood", "Vainilla y Coco", "ONE", "Hibiscus"], "nota": "Muestra de 5 ml para probar los aromas antes de elegir el formato grande. Precio por unidad.", "imagen": "https://acdn-us.mitiendanube.com/stores/002/130/994/products/img_7976-10e45958fb773c10ac17967838856403-640-0.webp"},
   {sku:"HS-400",nombre:"Home Spray",linea:"home-spray",tamano:"400ml",precio_mayorista:12000,precio_sugerido:25300,precio_sugerido_confirmado:true,aromas:"todos",personalizable_etiqueta:true},
   {sku:"HS-125",nombre:"Home Spray Petit",linea:"home-spray",tamano:"125ml",precio_mayorista:5000,precio_sugerido:10400,precio_sugerido_confirmado:true,aromas:"todos",personalizable_etiqueta:true},
   {sku:"HS-REFILL-1000",nombre:"Refill Home Spray",linea:"home-spray",tamano:"1000ml",precio_mayorista:30000,precio_sugerido:61000,precio_sugerido_confirmado:true,aromas:"todos",nota:"Viene solo el bidón, sin el frasco de home spray"},
@@ -557,7 +604,7 @@ const PRODUCTS = [
   {sku:"DIF-SERENE-250",nombre:"Difusor Serene",linea:"difusor-hogar",tamano:"250ml",precio_mayorista:13000,precio_sugerido:28800,precio_sugerido_confirmado:false,aromas:"todos",personalizable_etiqueta:true},
   {sku:"DIF-NORDICO-100",nombre:"Difusor Nórdico",linea:"difusor-hogar",tamano:"100cc",precio_mayorista:11500,precio_sugerido:23500,precio_sugerido_confirmado:true,aromas:"todos",personalizable_etiqueta:true},
   {sku:"DIF-LABRADO-400",sin_stock:true,nombre:"Difusor Labrado",linea:"difusor-hogar",tamano:"400ml",precio_mayorista:32000,precio_sugerido:55200,precio_sugerido_confirmado:true,aromas:"todos",personalizable_etiqueta:true},
-  {"sku": "DIF-REFILL-400", "nombre": "Refill Difusor", "linea": "difusor-hogar", "tamano": "400ml", "precio_mayorista": 12000, "precio_sugerido": 29900, "precio_sugerido_confirmado": true, "aromas": ["Bamboo", "Cerezo en Flor", "Cher", "Citric Bomb", "Flores Blancas", "Flor Oriental", "Gardenia", "Pepino y Melón", "Vainilla y Coco", "Santal Wood"], "nota": "Recarga de 400 ml. Incluye 5 varillas de ratán de 23 cm. No incluye el envase difusor.", "imagen": "https://acdn-us.mitiendanube.com/stores/002/130/994/products/pomelli_photoshoot_image_4_5_1113-7-f8bc770038b096f13217945984350483-640-0.webp"},
+  {"sku": "DIF-REFILL-400", "nombre": "Refill Difusor", "linea": "difusor-hogar", "tamano": "400ml", "precio_mayorista": 12000, "precio_sugerido": 29900, "precio_sugerido_confirmado": true, "aromas": ["Bamboo", "Cerezo en Flor", "Cher", "Citric Bomb", "Flores Blancas", "Flor Oriental", "Gardenia", "Pepino y Melón", "Vainilla y Coco", "Santal Wood", "ONE", "Hibiscus"], "nota": "Recarga de 400 ml. Incluye 5 varillas de ratán de 23 cm. No incluye el envase difusor.", "imagen": "https://acdn-us.mitiendanube.com/stores/002/130/994/products/pomelli_photoshoot_image_4_5_1113-7-f8bc770038b096f13217945984350483-640-0.webp"},
   {sku:"DIF-REFILL-1000",nombre:"Refill Difusor",linea:"difusor-hogar",tamano:"1000ml",precio_mayorista:30000,precio_sugerido:61000,precio_sugerido_confirmado:true,aromas:"todos",nota:"Viene solo el bidón, sin el difusor"},
   {sku:"DIF-AUTO-30",nombre:"Difusor de Auto",linea:"difusor-auto",tamano:"30ml",precio_mayorista:4000,precio_sugerido:5800,precio_sugerido_confirmado:true,aromas:"todos"},
   {sku:"VAR-50-X5",nombre:"Varillas 50cm",linea:"accesorios",tamano:"pack x5",precio_mayorista:3500,precio_sugerido:6000,precio_sugerido_confirmado:true},
@@ -668,6 +715,11 @@ document.getElementById("condToggle").addEventListener("click", () => {
 });
 
 /* ---------------- product grid ---------------- */
+function aromaLabel(nombre){
+  const aroma = AROMAS.find(a => a.nombre === nombre);
+  return aroma?.intensidad ? `${nombre} · ${aroma.intensidad}` : nombre;
+}
+
 function productCard(p){
   if (p.sin_stock) {
     const card = document.createElement("div");
@@ -692,7 +744,7 @@ function productCard(p){
       select.className = "aroma-pick";
       select.setAttribute("aria-label", `Aroma de ${p.nombre}`);
       const choices = p.aromas === "todos" ? AROMAS.map(a => a.nombre) : p.aromas;
-      choices.forEach(name => { const option = document.createElement("option"); option.value = name; option.textContent = name; select.appendChild(option); });
+      choices.forEach(name => { const option = document.createElement("option"); option.value = name; option.textContent = aromaLabel(name); select.appendChild(option); });
       const link = card.querySelector(".inquiry-btn");
       const updateInquiry = () => {link.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`Hola, quiero consultar el precio mayorista y la disponibilidad de ${p.nombre} ${p.tamano || ""}, aroma ${select.value}.`)}`;};
       select.addEventListener("change", updateInquiry);
@@ -724,7 +776,7 @@ function productCard(p){
         ${p.precio_sugerido ? `<span class="price-sug">Venta sugerida: ${aprox}${fmt(p.precio_sugerido)}</span>` : ""}
       </div>
       ${p.nota ? `<div class="nota-mini">${p.nota}</div>` : ""}
-      ${hasAroma ? `<select class="aroma-pick" data-sku="${p.sku}" aria-label="Aroma de ${p.nombre}">${aromasProducto.map(a=>`<option value="${a.nombre}" ${a.nombre === productDrafts.get(p.sku)?.aroma ? "selected" : ""}>${a.nombre}</option>`).join("")}</select>` : ""}
+      ${hasAroma ? `<select class="aroma-pick" data-sku="${p.sku}" aria-label="Aroma de ${p.nombre}">${aromasProducto.map(a=>`<option value="${a.nombre}" ${a.nombre === productDrafts.get(p.sku)?.aroma ? "selected" : ""}>${aromaLabel(a.nombre)}</option>`).join("")}</select>` : ""}
       <div class="add-row">
         <input class="product-qty" type="number" min="1" max="999" value="1" inputmode="numeric" aria-label="Cantidad de ${p.nombre}"><button class="add-btn" data-sku="${p.sku}">Agregar al pedido</button>
       </div>
@@ -1129,11 +1181,12 @@ document.querySelectorAll(".view-tab").forEach(tab => {
 
 function renderAromas(){
   const wrap = document.getElementById("aromasList");
-  wrap.innerHTML = AROMA_GUIDE.map(a => `
+  wrap.innerHTML = `<p class="intensity-intro">La intensidad te orienta sobre la presencia del aroma en el ambiente: delicada, media o alta.</p>` + AROMA_GUIDE.map(a => `
     <div class="aroma-card">
       ${a.perfil ? `<span class="perfil">${a.perfil}</span>` : ""}
       <h3>${a.nombre}</h3>
       ${a.descripcion ? `<p>${a.descripcion}</p>` : ""}
+      <div class="aroma-intensity"><span>Intensidad · <strong>${a.intensidad}</strong></span><span class="intensity-track" aria-hidden="true"><span style="width:${({Delicada:33.33,Media:66.66,Alta:100})[a.intensidad]}%"></span></span></div>
     </div>
   `).join("");
 }

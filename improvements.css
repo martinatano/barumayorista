@@ -122,3 +122,10 @@ input.search,.product-qty,.card select.aroma-pick,.purchase-type select,.filters
 
 /* Productos temporalmente agotados */
 .sold-out .add-btn:disabled { background: #ededed; color: #6b6b6b; cursor: not-allowed; border: 1px solid #dedede; box-shadow: none; }
+
+/* Intensidad de fragancias */
+#aromasList .intensity-intro{grid-column:1 / -1;margin:0;color:var(--muted);font-size:13px;line-height:1.7}
+.aroma-intensity{margin-top:auto;padding-top:12px;font-size:12px;color:var(--muted)}
+.aroma-intensity strong{font-weight:500;color:var(--ink)}
+.intensity-track{display:block;height:4px;margin-top:10px;background:#ddd;border-radius:4px;overflow:hidden}
+.intensity-track>span{display:block;height:100%;background:#555;border-radius:4px}
